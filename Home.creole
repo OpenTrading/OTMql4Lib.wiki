@@ -13,6 +13,9 @@ any Remote Procedure Call libraries to send commands to Mt4 for evaluation.
 
 === Documentation ===
 
+There is now an installer in the Releases section on github: see
+* [[Installation]]
+
 * [[CodeLibraries]]
 * [[CodeScripts]]
 

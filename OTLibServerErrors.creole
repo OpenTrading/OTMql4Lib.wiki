@@ -13,6 +13,8 @@ some kind of network error.
 {{{bool bOTLibServerErrorIsContinuable(int iErr) }}}
 
 {{{bool bOTLibServerErrorType(int iErr) }}}
+    Group the errors returned from trade server
+    so that we can take action based on classes of errors.
 
 Source code: [[MQL4/Libraries/OTMql4/OTLibServerErrors.mq4|https://github.com/OpenTrading/OTMql4Lib/raw/master/MQL4/Libraries/OTMql4/OTLibServerErrors.mq4]]
 

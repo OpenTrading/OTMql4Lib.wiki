@@ -7,16 +7,22 @@ It's a simple installer that asks where you want the software installed,
 and the location of your personal {{{AppData}}} Metatrader directory,
 and copies the files to the right places; it installs a copy of the
 documentation too.  Usually you could just overwrite old releases with
-new ones, but for now we recommend unistalling old releases before
-installing new ones in case the filenames have changed.
+new ones, but for now, we recommend uninstalling old releases before
+installing new ones in case the filenames or locations have changed.
 
-The location of your personal Metatrader directory to install into is no longer the
-{{{Program Files}}} directory
-(something like {{{c:/Program Files/MetaTrader 4 Terminal/}}})
+If you have a recent (2016) release of Mt4, the location of your personal
+Metatrader directory to install into is no longer the {{{Program Files}}}
+directory (something like {{{c:\Program Files\MetaTrader 4 Terminal}}})
 but rather your personal {{{AppData}}} directory (something like
 {{{c:\Users\Administrator\AppData\Roaming\MetaQuotes\Terminal\LONGHEXNAME}}}).
-When Setup asks you to select your existing Metatrader 4 folder in which Setup
-should install MQL4 files, use the Browse button to select it, then click Next.
+
+When you start Metatrader, look for the {{{Data Directory:}}} message
+in the Journal log.  Usually there are 2 possibilities: if you have a
+subdirectory of your {{{Users\AppData\Roaming\MetaQuotes\Terminal}}} and
+then a long hexadecimal name, use it. Otherwise look in {{{c:\Program Files}}}
+for the {{{Metatrader directory}}}.  Use the Browse button to select it,
+then click Next.
+
 
 === Install from Source ===
 
